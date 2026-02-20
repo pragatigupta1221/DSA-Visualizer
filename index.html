@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DSA Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>DSA Visualizer</h1>
+
+    <div class="controls">
+        <button onclick="generateArray()">Generate Array</button>
+
+        <button onclick="bubbleSort()">Bubble Sort</button>
+        <button onclick="selectionSort()">Selection Sort</button>
+        <button onclick="insertionSort()">Insertion Sort</button>
+        <!-- <button onclick="binarySearch()">Binary Search</button> -->
+        <button onclick="mergeSort()">Merge Sort</button>
+        <button onclick="binarySearch()">Binary Search</button>
+        
+
+        <label style="margin-left:10px;">Speed</label>
+        <input type="range" min="50" max="1000" value="300" id="speed">
+        
+    </div>
+
+    <!-- 🔴 THIS WAS MISSING – VERY IMPORTANT -->
+    <p id="complexity"></p>
+
+    <div id="array-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

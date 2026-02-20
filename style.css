@@ -1,0 +1,162 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #0f172a;
+    color: white;
+}
+
+.controls {
+    margin: 20px;
+}
+
+button {
+    padding: 8px 12px;
+    margin: 5px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#array-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    height: 350px;
+    margin-top: 30px;
+}
+
+.bar {
+    width: 20px;
+    margin: 0 2px;
+    background-color: #38bdf8;
+}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #e5e7eb;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2.4rem;
+    font-weight: 700;
+}
+
+/* Control Panel */
+.controls {
+    background: #020617;
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+button {
+    background: #38bdf8;
+    border: none;
+    color: #020617;
+    padding: 10px 16px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+button:hover:not(:disabled) {
+    background: #0ea5e9;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    background: #475569;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Speed Slider */
+input[type="range"] {
+    accent-color: #52a2c4;
+}
+
+/* Complexity text */
+#complexity {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+    color: #94a3b8;
+}
+
+/* Array Container */
+#array-container {
+    background: #020617;
+    height: 320px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 4px;
+    padding: 15px;
+    border-radius: 14px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+
+ .bar {
+  width: 30px;         
+  margin: 0 4px;
+  background: #545282;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  border-radius: 6px;
+  transition: height 0.3s ease;
+ border-radius: 6px 6px 0 0
+}
+
+
+  
+
+.bar.compare {
+    box-shadow: 0 0 10px rgba(239, 68, 68, 0.8);
+}
+.bar {
+  transition: height 0.3s ease, background-color 0.3s ease, transform 0.2s;
+  cursor: pointer;
+}
+
+.bar:hover {
+  transform: scaleY(1.05);
+  filter: brightness(1.2);
+}
+button {
+  transition: all 0.2s ease;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+button.active {
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  box-shadow: 0 0 12px #38bdf8;
+}
+
+
+
